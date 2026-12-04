@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>프로젝트 기록 - 신동빈</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header>
+            <div class="inner">
+                <a class="brand" href="#top" title="메인 화면으로">&lt;Dabin /&gt;</a>
+                <nav class="menu" aria-label="메뉴">
+                    <a href="#about">소개</a>
+                    <a href="#results">요약</a>
+                    <a href="#projects">프로젝트</a>
+                    <a href="#retro">희고</a>
+                    <a href="#contact">연락</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="sec hero" id="top">
+                <div class="inner">
+                    <div>
+                        <span class="tag">프로젝트 기록</span>
+                        <h1>만든 것을<br>모아 둡니다.</h1>
+                        <p>웹 프로그래밍을 배우며 만든 프로젝트를 하곳에 모았습니다. 카드를 누르면 완성된 페이지로 이동합니다.</p>
+                        <div class="btns">
+                            <a class="btn" href="#projects">프로젝트 보기</a>
+                            <a class="btn alt" href="https://github.com/lamp09" target="_blank" rel="noopener">Github 가기</a>
+                        
+                        </div>
+                    </div>
+                    <dl class="box">
+                        <div><dt>기록 시작</dt><dd>2026년 9월</dd></div>
+                        <div><dt>주로 쓰는 것</dt><dd>HTML, CSS, JavaScript</dd></div>
+                        <div><dt>저장소</dt><dd>Github</dd></div>
+                        <div><dt>최근 업데이트</dt><dd>2026년 12월</dd></div>
+                    </dl>
+                </div>
+            </section>
+            <section class="sec" id="about">
+                <div class="inner">
+                    <h2>소개</h2>
+                    <p class="intro">이 기록을 남기는 사람입니다.</p>
+                    <div class="about">
+                        <div class="photo" aria-hidden="true">신</div>
+                        <div class="about-text">
+                            <p>안녕하세요, 컴퓨터공학을 공부하는 신동빈입니다. 웹 프로그래밍을 배우면서 눈에 보이는 화면을 직접 만드는 일이 가장 재미있다는 것을 알게 되었습니다.</p>
+                            <p>만든 것은 Github에 올리고, 무엇을 배웠는지 한 줄씩 남깁니다. 이 페이지는 그 기록입니다.</p>
+                        </div>
+                        <dl class="box">
+                            <div><dt>이름</dt><dd>신동빈</dd></div>
+                            <div><dt>전공</dt><dd>신라대학교 컴퓨터공학부</dd></div>
+                            <div><dt>관심 분야</dt><dd>웹 프로그래밍, 웹 게임, 게임 기획 및 개발</dd></div>
+                            <div><dt>목표</dt><dd>소비자가 행복해지는 게임을 만드는 기발자</dd></div>
+                            <div><dt>이메일</dt><dd><a href="sdb9799@naver.com">sdb9799@naver.com</a></dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </section>
+            <section class="sec" id="results">
+                <div class="inner">
+                    <h2>한 눈에 보기</h2>
+                    <p class="intro">지금까지 쌓인 기록입니다.</p>
+                    <div class="nums">
+                        <div class="num">
+                            <strong>
+                                <span class="count" id="projectCount" data-to="0"></span><small>개</small>
+                            </strong>
+                            <span>완성한 프로젝트</span>
+                        </div>
+                        <div class="num">
+                            <strong>
+                                <span class="count" data-to="3">3</span><small>가지</small>
+                            </strong>
+                            <span>사용한 언어 (HTML, CSS, JavaScript)</span>
+                        </div>
+                        <div class="num">
+                            <strong>
+                                <span class="count" data-to="4">4</span><small>개월</small>
+                            </strong>
+                            <span>기록한 기간</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="sec" id="projects">
+                <div class="inner">
+                    <h2>프로젝트</h2>
+                    <p class="intro">오래된 순서대로 정리했습니다. 카드를 누르면 완성된 페이지가 새 탭으로 열립니다.</p>
+                    <div class="filters" id="filters" role="group" aria-label="프로젝트 분류"></div>
+                    <div class="cards" id="cards"></div>
+                    <noscript>
+                        <p>프로젝트 목록을 보려면 JavaScript를 켜 주세요.</p>
+                    </noscript>
+                </div>
+            </section>
+            <section class="sec" id="retro">
+                <div class="inner">
+                    <h2>한 줄 회고</h2>
+                    <p class="intro">4개월을 돌아보며 한 줄씩 남깁니다.</p>
+                    <ul class="retro">
+                        <li>
+                            <p class="q">가장 어려웠던 것</p>
+                            <p class="a">반복문으로 버튼을 만드는 부분이 가장 어려웠습니다.</p>
+                        </li>
+                        <li>
+                            <p class="q">가장 재미있었던 것</p>
+                            <p class="a">내가 만든 게임을 직접 눌러 보는 것이 가장 재미있었습니다.</p>
+                        </li>
+                        <li>
+                            <p class="q">가장 뿌듯했던 것</p>
+                            <p class="a">새로고침해도 기록이 그대로 남았을 때 가장 뿌듯 했습니다.</p>
+                        </li>
+                        <li>
+                            <p class="q">다음 목표</p>
+                            <p class="a">직접 게임을 제작해 사람들에게 배포 하고 싶습니다.</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <section class="sec" id="contact">
+                <div class="inner">
+                    <div>
+                        <h2>Github 에서 더 보기</h2>
+                        <p>모든 저장소는 프로필 페이지에서 볼 수 있습니다.</p>
+                    </div>
+                    <a class="btn" href="https://gihub.com/lamp09" target="_blank" rel="noopener">github.com/lamp09</a>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="inner">
+                <span>&copy;2026 신동빈</span>
+                <span>HTML, CSS, JavaScript 로 만들었습니다.</span>
+            </div>
+        </footer>
+
+
+
+
+
+        <script src="js/script.js"></script>
+    </body>
+</html>
