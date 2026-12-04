@@ -23,7 +23,7 @@ const projects = [
     {data: '2026.10', tech:'HTML, CSS',
     title: '숫자 맞추기 게임', type: '게임',
     summary: '1 부터 100 사이의 숫자를 5번의 기회 안에 맞히는 게임입니다.',
-    learn: 'Math.random, 입렦밧 읽기, 남은 기회 관리',
+    learn: 'Math.random, 입력 읽기, 남은 기회 관리',
     url: 'https://lamp09.github.io/number-guess/'},
     {data: '2026.10', tech:'HTML, CSS',
     title: 'Todo-list', type: '앱',
@@ -40,6 +40,22 @@ const projects = [
     summary: '메뉴를 눌러 주문을 담고 총 수량과 결제금액을 확인합니다.',
     learn: '장바구니 배열, 합계 계산, localStorage 저장',
     url: 'https://lamp09.github.io/cafeKiosk/'},
+    { date: '2026.11', tech: 'HTML, CSS, JavaScript', title: '나만의 명함만들기', type: '앱',
+    summary: '기본 정보와 연락처, 한줄 소개를 작성하고 나만의 명함을 제작합니다.',
+    learn: '섹션 구성, 정보 입력란 구성',
+    url: 'https://lamp09.github.io/business-card/' },
+    { date: '2026.11', tech: 'HTML, CSS, JavaScript', title: '오늘의 운세', type: '웹사이트',
+    summary: '오늘 하루의 운세를 확인하는 웹사이트 입니다.',
+    learn: '섹션 구성, 목록 생성 및 삭제, 체크, 랜덤 리스트',
+    url: 'https://lamp09.github.io/Today-s-Luck/' },
+    { date: '2026.11', tech: 'HTML, CSS, JavaScript', title: '자기소개서', type: '웹사이트',
+    summary: '이름, 학과, 사용가능한 언어, 수상 내역 등을 기입한 자기소개서입니다.',
+    learn: '섹션 구성, 날짜 및 시간',
+    url: 'https://lamp09.github.io/Web_Practice/' },
+    { date: '2026.11', tech: 'HTML, CSS, JavaScript', title: '자기소개서', type: '웹사이트',
+    summary: '이름, 학과, 사용가능한 언어, 수상 내역 등을 기입한 자기소개서입니다.',
+    learn: '섹션 구성, 날짜 및 시간',
+    url: 'https://lamp09.github.io/Web_Practice/' }
 ];
 
 function makeCard(p) {
